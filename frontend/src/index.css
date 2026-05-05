@@ -1,0 +1,64 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #f7f6f3;
+  --surface: #ffffff;
+  --border: #e4e2dc;
+  --border-strong: #c9c7c0;
+  --text-primary: #1a1916;
+  --text-secondary: #6b6860;
+  --text-muted: #9e9c96;
+  --accent: #1a1916;
+  --accent-light: #f0efe9;
+  --danger: #c0392b;
+  --danger-bg: #fdf2f0;
+  --success: #1a6b3c;
+  --success-bg: #f0f7f3;
+  --font: 'DM Sans', system-ui, sans-serif;
+  --mono: 'DM Mono', monospace;
+  --radius: 10px;
+  --radius-sm: 6px;
+  --transition: 150ms ease;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text-primary);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--text-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--border-strong);
+  transition: text-decoration-color var(--transition);
+}
+
+a:hover {
+  text-decoration-color: var(--text-primary);
+}
+
+button {
+  font-family: var(--font);
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-size: 15px;
+}
+
+input {
+  font-family: var(--font);
+  font-size: 15px;
+}
